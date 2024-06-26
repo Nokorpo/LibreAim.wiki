@@ -32,6 +32,10 @@ description = "Random static targets."
 time = 30
 player_movement = true
 
+[score]
+score_per_hit = 1
+accuracy_multiplier = false
+
 [target]
 spawn_location = {
 	"x": [-5, 5],
