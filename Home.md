@@ -10,7 +10,7 @@ This project is free and open source, so you can download it and modify it howev
 
 ## How to contribute
 
-If you end up randomly reading this, you should notice that LibreAim is just produced by one human at this moment, and almost no one knows about LibreAim, but as an open source project, I'm very open to people wanting to collaborate.
+LibreAim is open to new contributors, we have a [Discord community](https://discord.gg/u2Hm8sMagF) if you want to know more!
 
 1. **⭐ Star it on GitHub**: The easiest thing you can do is to give it a star on GitHub, and help it gain visibility.
 2. **🌌 Download the project and play with it**: You can just use the tool youself, see the code and how things works.
